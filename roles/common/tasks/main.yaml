@@ -8,7 +8,7 @@
 
 - name: change the variable
   set_fact: # We can create variables in tasks using set_fact
-    os: "Debian"    
+    OS: "Debian"    
 
 - name: msg-3
   debug:
