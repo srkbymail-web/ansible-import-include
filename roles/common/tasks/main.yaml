@@ -4,7 +4,7 @@
 
 - name: msg-2
   debug:
-    msg: "Hi from MSG-2"
+    msg: "Hi from MSG-2 {{item}}"
 
 # - name: change the variable
 #   set_fact: # We can create variables in tasks using set_fact
@@ -13,7 +13,9 @@
 - name: msg-3
   debug:
     msg: "Hi from MSG-3"
+  #when: OS == RedHat  
 
 - name: msg-4
   debug:
     msg: "Hi from MSG-4"
+  #when: OS == RedHat 
